@@ -1,0 +1,5 @@
+{
+  "name": "Copy of 去水印 (Watermark Remover)",
+  "description": "An AI-powered application to remove watermarks from images using the Gemini API. Features brush selection, undo, and instant preview.",
+  "requestFramePermissions": []
+}
